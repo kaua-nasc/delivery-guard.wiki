@@ -1,0 +1,6 @@
+O software é composto por três principais componentes: frontend, backend e o modelo de Inteligência Artificial (IA). Todos esses componentes estão organizados em um único repositório no GitHub, com o objetivo de facilitar a colaboração e o entendimento por parte da equipe de desenvolvimento.
+
+- Backend: Desenvolvido em Python, utilizando o framework FastAPI e seguindo o padrão MVC (Model-View-Controller) para promover uma melhor separação de responsabilidades e organização do código.
+- Frontend: Construído com JavaScript/TypeScript, utilizando o framework React, proporcionando uma interface moderna, responsiva e eficiente para os administradores do sistema.
+
+![Diagrama Processamento de uma requisição](https://www.plantuml.com/plantuml/dpng/VPA_Rjim48TtFiKXKp84sJiKaUeAyDIW7ZeK7GxKHI3CFyBnPA0j-ZGTyWHz0hzOZnHhHAWH3pR8x-CTVqS_Pa6M9NYJZoxEo1Z0fZ2dI54EyjqJC5d1E7ao1gqaXW_UAQIs-ZGJuvZOc1dj4IU2cuFBGW5X9DYHa3s_d7-diXeObv5kuAS1_NpjdlPbzsCKhO3V03Ferie6vsk19qwMSiQWBLDL2bcTBucFnDUjbQtUWVZapY_r2lkkOFrPKO_HrlsTPiWLxVg6XW5kUyr4SOH1amwSekZYhcgAL-_VDdHZSB6mYsb-6TEc1VVtxqiwUATvJqwpbORw3S8OCzOP6HMgkElLEw0_NSLr1BNGi_FaU2kPIbLhCwYYC4q8WTIQA9X6YhJlthwIyasjpoI98q8Mb2N3xNDzquUyv9cSu4EcQM6yUzsYfkbaGUz-j8F_jJ7jVrHFN0POpjM7XHbT96yke5ZbXNHCoJlhv5MvFvHDOPVU_P9jYzV0faMBj2tmg6m9_Yy0)
